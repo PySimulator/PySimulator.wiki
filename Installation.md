@@ -7,4 +7,4 @@
  * Run PySimulator by clicking on the desktop icon after the installation.
 
 ## Known problems
- * What to do if PySimulator fails to export charts as rasterized images? See [#9](https://github.com/PySimulator/PySimulator/issues/9) for a possible solution.
+ * What to do if PySimulator fails to export charts as rasterized images? See [#9](../issues/9) for a possible solution.
