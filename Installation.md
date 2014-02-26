@@ -1,0 +1,1 @@
+ * What to do if PySimulator fails to export charts as rasterized images? See [#9](https://github.com/PySimulator/PySimulator/issues/9) for a possible solution.
