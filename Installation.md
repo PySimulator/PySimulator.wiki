@@ -1,6 +1,6 @@
-## Requirements
- * The all-inclusive-option: Python(x,y) >= 2.7.5 (from http://www.pythonxy.org)
- * The manual way using provided binaries:
+## Python requirements
+ * The (32-bit-only) all-inclusive option: Python(x,y) >= 2.7.5 (from http://www.pythonxy.org)
+ * The manual way using provided binaries for 32 and 64-bit Python:
   * Python >= 2.7.5 (from http://www.python.org)
   * Setuptools (from http://www.lfd.uci.edu/~gohlke/pythonlibs/#setuptools)
   * PySide >= 1.1 (from http://qt-project.org/wiki/PySide_Binaries_Windows)
@@ -14,10 +14,12 @@
   * SciPy (from http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy)
   * H5py (from http://www.lfd.uci.edu/~gohlke/pythonlibs/#h5py)
   * Pillow (from http://www.lfd.uci.edu/~gohlke/pythonlibs/#pil)
-  * PyWin32 (from https://sourceforge.net/projects/pywin32/files/pywin32/)
+  * PyWin32 (from www.lfd.uci.edu/~gohlke/pythonlibs/#pywin32)
+  * Assimulo >= 2.3 (from http://www.lfd.uci.edu/~gohlke/pythonlibs/#assimulo)
 
 ## Setup steps
  * Start "Install PySimulator.bat".
+ * Download and install Assimulo if not yet downloaded or installed.
  * Run PySimulator by clicking on the desktop icon after the installation.
 
 ## Known problems
