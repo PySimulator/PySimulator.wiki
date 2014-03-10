@@ -2,4 +2,4 @@ The environment provides a graphical user interface for simulating different mod
 
 For further information see the [publication](http://www.ep.liu.se/ecp/076/053/ecp12076053.pdf) or the [slides](http://elib.dlr.de/81304/1/PySimulator-MODPROD.pdf).
 
-The current Version as well as older versions are available through [releases](../releases). Check the [[Installation]] instructions for required Python modules.
+The current version as well as older versions are available through [releases](../releases). Check the [[Installation]] instructions for required Python modules.
