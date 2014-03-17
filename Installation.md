@@ -1,21 +1,21 @@
 ## Python requirements
- * The (32-bit-only) all-inclusive option: Python(x,y) >= 2.7.5 (from http://www.pythonxy.org)
+ * The (32-bit-only) all-inclusive option: [Python(x,y)](http://www.pythonxy.org) >= 2.7.5
  * The manual way using provided binaries for 32 and 64-bit Python:
-  * Python >= 2.7.5 (from http://www.python.org)
-  * Setuptools (from http://www.lfd.uci.edu/~gohlke/pythonlibs/#setuptools)
-  * PySide >= 1.1 (from http://qt-project.org/wiki/PySide_Binaries_Windows)
-  * NumPy >= 1.6 (from http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
-  * Six (from http://www.lfd.uci.edu/~gohlke/pythonlibs/#six)
-  * Python-Dateutil (from http://www.lfd.uci.edu/~gohlke/pythonlibs/#python-dateutil)
-  * Pytz (from http://www.lfd.uci.edu/~gohlke/pythonlibs/#pytz)
-  * Pyparsing (from http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyparsing)
-  * Matplotlib >= 1.0 (from http://www.lfd.uci.edu/~gohlke/pythonlibs/#matplotlib)
-  * ETS >= 4.2 (includes Traits, Chaco) (from http://www.lfd.uci.edu/~gohlke/pythonlibs/#ets)
-  * SciPy (from http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy)
-  * H5py (from http://www.lfd.uci.edu/~gohlke/pythonlibs/#h5py)
-  * Pillow (from http://www.lfd.uci.edu/~gohlke/pythonlibs/#pil)
-  * PyWin32 (from www.lfd.uci.edu/~gohlke/pythonlibs/#pywin32)
-  * Assimulo >= 2.3 (from http://www.lfd.uci.edu/~gohlke/pythonlibs/#assimulo)
+  * [Python](http://www.python.org) >= 2.7.5
+  * [Setuptools](http://www.lfd.uci.edu/~gohlke/pythonlibs/#setuptools)
+  * [PySide](http://qt-project.org/wiki/PySide_Binaries_Windows) >= 1.1
+  * [NumPy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy) >= 1.6
+  * [Six](http://www.lfd.uci.edu/~gohlke/pythonlibs/#six)
+  * [Python-Dateutil](http://www.lfd.uci.edu/~gohlke/pythonlibs/#python-dateutil)
+  * [Pytz](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pytz)
+  * [Pyparsing](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyparsing)
+  * [Matplotlib](http://www.lfd.uci.edu/~gohlke/pythonlibs/#matplotlib) >= 1.0
+  * [ETS](http://www.lfd.uci.edu/~gohlke/pythonlibs/#ets) >= 4.2 (includes Traits, Chaco)
+  * [SciPy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy)
+  * [H5py](http://www.lfd.uci.edu/~gohlke/pythonlibs/#h5py)
+  * [Pillow](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pil)
+  * [Assimulo](http://www.lfd.uci.edu/~gohlke/pythonlibs/#assimulo) >= 2.3
+  * [PyWin32](www.lfd.uci.edu/~gohlke/pythonlibs/#pywin32) (required by SimulationX plugin)
 
 ## Setup steps
  * Start "Install PySimulator.bat".
