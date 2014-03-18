@@ -15,7 +15,7 @@
   * [H5py](http://www.lfd.uci.edu/~gohlke/pythonlibs/#h5py)
   * [Pillow](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pil)
   * [Assimulo](http://www.lfd.uci.edu/~gohlke/pythonlibs/#assimulo) >= 2.3
-  * [PyWin32](www.lfd.uci.edu/~gohlke/pythonlibs/#pywin32) (required by SimulationX plugin)
+  * [PyWin32](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pywin32) (required by SimulationX plugin)
 
 ## Setup steps
  * Start "Install PySimulator.bat".
