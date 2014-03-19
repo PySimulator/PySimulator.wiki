@@ -3,6 +3,8 @@
  * The manual way using provided binaries for 32 and 64-bit Python:
   * [Python](http://www.python.org) >= 2.7.5
   * [Setuptools](http://www.lfd.uci.edu/~gohlke/pythonlibs/#setuptools)
+  * [Backports.ssl_match_hostname](http://www.lfd.uci.edu/~gohlke/pythonlibs/#backports)
+  * [Tornado](http://www.lfd.uci.edu/~gohlke/pythonlibs/#tornado)
   * [PySide](http://qt-project.org/wiki/PySide_Binaries_Windows) >= 1.1
   * [NumPy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy) >= 1.6
   * [Six](http://www.lfd.uci.edu/~gohlke/pythonlibs/#six)
