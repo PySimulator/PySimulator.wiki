@@ -17,7 +17,7 @@
   * [SciPy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy)
   * [H5py](http://www.lfd.uci.edu/~gohlke/pythonlibs/#h5py)
   * [Pillow](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pil)
-  * [python-sundials](http://www.lfd.uci.edu/~gohlke/pythonlibs/#python-sundials) == 0.5 (required by FMUSimulatorDLR plugin, [mirror](http://tbeu.de/py))
+  * [Python-sundials](http://www.lfd.uci.edu/~gohlke/pythonlibs/#python-sundials) == 0.5 (required by FMUSimulatorDLR plugin, [mirror](http://tbeu.de/py))
   * [Assimulo](http://www.lfd.uci.edu/~gohlke/pythonlibs/#assimulo) >= 2.3 (required by FMUSimulator and FMUSimulatorDLR plugin, [mirror](http://tbeu.de/py))
   * [PyWin32](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pywin32) (required by SimulationX plugin)
 
