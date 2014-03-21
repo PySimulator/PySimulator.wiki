@@ -17,12 +17,13 @@
   * [SciPy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy)
   * [H5py](http://www.lfd.uci.edu/~gohlke/pythonlibs/#h5py)
   * [Pillow](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pil)
-  * [Assimulo](http://www.lfd.uci.edu/~gohlke/pythonlibs/#assimulo) >= 2.3
+  * [python-sundials](http://www.lfd.uci.edu/~gohlke/pythonlibs/#python-sundials) == 0.5 (required by FMUSimulatorDLR plugin, [mirror](http://tbeu.de/py))
+  * [Assimulo](http://www.lfd.uci.edu/~gohlke/pythonlibs/#assimulo) >= 2.3 (required by FMUSimulator and FMUSimulatorDLR plugin, [mirror](http://tbeu.de/py))
   * [PyWin32](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pywin32) (required by SimulationX plugin)
 
 ## Setup steps
  * Start "Install PySimulator.bat".
- * Download and install Assimulo if not yet downloaded or installed.
+ * Download and install python-sundials and Assimulo packages if not yet downloaded or installed.
  * Run PySimulator by clicking on the desktop icon after the installation.
 
 ## Known problems
