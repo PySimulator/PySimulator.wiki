@@ -1,4 +1,5 @@
 ## Python requirements
+### Mandatory packages
  * The (32-bit-only) all-inclusive option: [Python(x,y)](http://www.pythonxy.org) >= 2.7.5
  * The manual way using provided binaries for 32 and 64-bit Python:
   * [Python](http://www.python.org) >= 2.7.5
@@ -17,10 +18,14 @@
   * [SciPy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy)
   * [H5py](http://www.lfd.uci.edu/~gohlke/pythonlibs/#h5py)
   * [Pillow](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pil)
+
+### Optional packages
+ * Some plugins have additional dependencies
   * [Python-sundials](http://www.lfd.uci.edu/~gohlke/pythonlibs/#python-sundials) == 0.5 (required by FMUSimulatorDLR plugin, [mirror](http://tbeu.de/py))
   * [Assimulo](http://www.lfd.uci.edu/~gohlke/pythonlibs/#assimulo) >= 2.3 (required by FMUSimulator and FMUSimulatorDLR plugin, [mirror](http://tbeu.de/py))
   * [PyWin32](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pywin32) (required by SimulationX plugin)
-  * [msgpack-python](http://www.lfd.uci.edu/~gohlke/pythonlibs/#msgpack) (required by ReconMeld plugin)
+  * [Msgpack-python](http://www.lfd.uci.edu/~gohlke/pythonlibs/#msgpack) >= 0.4 (required by ReconMeld plugin)
+  * [DyMat](https://pypi.python.org/pypi/DyMat) >= 0.5 (required by ReconMeld plugin)
 
 ## Setup steps
  * Start "Install PySimulator.bat".
