@@ -20,6 +20,7 @@
   * [Python-sundials](http://www.lfd.uci.edu/~gohlke/pythonlibs/#python-sundials) == 0.5 (required by FMUSimulatorDLR plugin, [mirror](http://tbeu.de/py))
   * [Assimulo](http://www.lfd.uci.edu/~gohlke/pythonlibs/#assimulo) >= 2.3 (required by FMUSimulator and FMUSimulatorDLR plugin, [mirror](http://tbeu.de/py))
   * [PyWin32](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pywin32) (required by SimulationX plugin)
+  * [msgpack-python](http://www.lfd.uci.edu/~gohlke/pythonlibs/#msgpack) (required by ReconMeld plugin)
 
 ## Setup steps
  * Start "Install PySimulator.bat".
