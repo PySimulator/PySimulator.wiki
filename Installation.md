@@ -1,5 +1,5 @@
 ## Python requirements
-### Mandatory packages
+### Mandatory libraries
  * The (32-bit-only) all-inclusive option: [Python(x,y)](http://www.pythonxy.org) >= 2.7.5
  * The manual way using provided binaries for 32 and 64-bit Python:
   * [Python](http://www.python.org) >= 2.7.5
@@ -19,7 +19,7 @@
   * [H5py](http://www.lfd.uci.edu/~gohlke/pythonlibs/#h5py)
   * [Pillow](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pil)
 
-### Optional packages
+### Optional libraries
  * Some plugins have additional package dependencies:
   * [Python-sundials](http://www.lfd.uci.edu/~gohlke/pythonlibs/#python-sundials) == 0.5 (required by FMUSimulatorDLR plugin, [mirror](http://tbeu.de/py))
   * [Assimulo](http://www.lfd.uci.edu/~gohlke/pythonlibs/#assimulo) >= 2.3 (required by FMUSimulator and FMUSimulatorDLR plugin, [mirror](http://tbeu.de/py))
