@@ -25,7 +25,7 @@
   * [Assimulo](http://www.lfd.uci.edu/~gohlke/pythonlibs/#assimulo) >= 2.3 (required by FMUSimulator and FMUSimulatorDLR plugin, [mirror](http://tbeu.de/py))
   * [PyWin32](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pywin32) (required by SimulationX plugin)
   * [Msgpack-python](http://www.lfd.uci.edu/~gohlke/pythonlibs/#msgpack) >= 0.4 (required by ReconMeld plugin)
-  * [DyMat](https://pypi.python.org/pypi/DyMat) >= 0.5 (required by ReconMeld plugin)
+  * [DyMat](http://www.j-raedler.de/projects/DyMat) >= 0.5 (required by ReconMeld plugin)
   * [OMPython](https://openmodelica.org/index.php/home/tools/212) (required by OpenModelica plugin)
 
 ## Setup steps
