@@ -24,6 +24,7 @@
   * [Python-sundials](http://www.lfd.uci.edu/~gohlke/pythonlibs/#python-sundials) == 0.5 (required by FMUSimulatorDLR plugin, [mirror](http://tbeu.de/py))
   * [Assimulo](http://www.lfd.uci.edu/~gohlke/pythonlibs/#assimulo) >= 2.3 (required by FMUSimulator and FMUSimulatorDLR plugin, [mirror](http://tbeu.de/py))
   * [PyWin32](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pywin32) (required by SimulationX plugin)
+  * [PyRecon](https://pypi.python.org/pypi/pyrecon) >= 0.3 (required by ReconMeld plugin)
   * [Msgpack-python](http://www.lfd.uci.edu/~gohlke/pythonlibs/#msgpack) >= 0.4 (required by ReconMeld plugin)
   * [DyMat](http://www.j-raedler.de/projects/DyMat) >= 0.5 (required by ReconMeld plugin)
   * [OMPython](https://openmodelica.org/index.php/home/tools/212) (required by OpenModelica plugin)
