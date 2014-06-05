@@ -27,7 +27,7 @@
   * [PyRecon](https://pypi.python.org/pypi/pyrecon) >= 0.3 (required by ReconMeld plugin)
   * [Msgpack-python](http://www.lfd.uci.edu/~gohlke/pythonlibs/#msgpack) >= 0.4 (required by ReconMeld plugin)
   * [DyMat](http://www.j-raedler.de/projects/DyMat) >= 0.5 (required by ReconMeld plugin)
-  * [OMPython](https://openmodelica.org/index.php/home/tools/212) (required by OpenModelica plugin)
+  * [OMPython](https://pypi.python.org/pypi/OMPython) >= 2.0 (required by OpenModelica plugin)
 
 ## Setup steps
  * Start "Install PySimulator.bat".
