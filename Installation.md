@@ -2,7 +2,7 @@
 ### Mandatory libraries and extension packages
  * The (32-bit-only) all-inclusive option: [Python(x,y)](http://www.pythonxy.org) >= 2.7.5
  * The manual way using provided binaries for 32 and 64-bit Python:
-  * [Python](http://www.python.org) >= 2.7.5
+  * [Python 2](http://www.python.org) >= 2.7.5
   * [Setuptools](http://www.lfd.uci.edu/~gohlke/pythonlibs/#setuptools)
   * [Backports.ssl_match_hostname](http://www.lfd.uci.edu/~gohlke/pythonlibs/#backports)
   * [Tornado](http://www.lfd.uci.edu/~gohlke/pythonlibs/#tornado)
