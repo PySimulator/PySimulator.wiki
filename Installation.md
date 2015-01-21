@@ -28,6 +28,7 @@
   * [Msgpack-python](http://www.lfd.uci.edu/~gohlke/pythonlibs/#msgpack) >= 0.4 (required by ReconMeld plugin)
   * [DyMat](http://www.j-raedler.de/projects/DyMat) >= 0.5 (required by ReconMeld plugin)
   * [OMPython](https://pypi.python.org/pypi/OMPython) >= 2.0 (required by OpenModelica plugin)
+  * [BeautifulSoup](http://www.crummy.com/software/BeautifulSoup) >= 4.3.2  (required by Testing plugin)
 
 ## Setup steps
  * Start "Install PySimulator.bat".
