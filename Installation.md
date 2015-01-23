@@ -14,7 +14,7 @@
   * [Pyparsing](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyparsing)
   * [Matplotlib](http://www.lfd.uci.edu/~gohlke/pythonlibs/#matplotlib) >= 1.0
   * [ETS](http://www.lfd.uci.edu/~gohlke/pythonlibs/#ets) >= 4.2 (includes Traits, Chaco)
-  * [PIL](http://cs101.kaist.ac.kr/2014_spring/xe/index.php?document_srl=5567) == 1.1.7 ([mirror](http://tbeu.de/py))
+  * [PIL](http://tbeu.de/py) == 1.1.7
   * [SciPy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy)
   * [H5py](http://www.lfd.uci.edu/~gohlke/pythonlibs/#h5py)
   * [Pillow](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pil)
